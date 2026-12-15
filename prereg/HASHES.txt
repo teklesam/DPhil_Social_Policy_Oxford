@@ -1,2 +1,4 @@
 # SHA-256 hashes of registered pre-registration files
 # Format: <sha256>  <file>  <git tag>  <ResearchBox box number>  <date registered>
+bb3c5ea357b28d9a1e7b701de7977766860789bb740d62e64a967546dbf021cb  prereg/prereg_RQ1_v1.0.pdf  prereg-RQ1-v1.0  ResearchBox:pending  2026-12-15
+e26cf75c36d42c83a2bd5714b5b5a7c1e08d9096e37e259450824bc6879b5cc9  prereg/prereg_RQ1_v1.0.md  prereg-RQ1-v1.0  (source of the PDF)  2026-12-15
