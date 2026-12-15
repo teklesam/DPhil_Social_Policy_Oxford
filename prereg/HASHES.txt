@@ -1,4 +1,8 @@
 # SHA-256 hashes of registered pre-registration files
 # Format: <sha256>  <file>  <git tag>  <ResearchBox box number>  <date registered>
-bb3c5ea357b28d9a1e7b701de7977766860789bb740d62e64a967546dbf021cb  prereg/prereg_RQ1_v1.0.pdf  prereg-RQ1-v1.0  ResearchBox:pending  2026-12-15
+bb3c5ea357b28d9a1e7b701de7977766860789bb740d62e64a967546dbf021cb  prereg/prereg_RQ1_v1.0.pdf  prereg-RQ1-v1.0  ResearchBox:#12432  2026-12-15
 e26cf75c36d42c83a2bd5714b5b5a7c1e08d9096e37e259450824bc6879b5cc9  prereg/prereg_RQ1_v1.0.md  prereg-RQ1-v1.0  (source of the PDF)  2026-12-15
+43946fde6bbb6dc17ff359fb161e5fa7276c443b19816ed249ff922353803648  prereg/prereg_RQ2_v1.0.pdf  prereg-RQ2-v1.0  ResearchBox:pending  2026-12-15
+bbd35a0b20b6084a5e33d5b52cd3c9755929698e38bdcd57980e43d5d7bad626  prereg/prereg_RQ2_v1.0.md  prereg-RQ2-v1.0  (source of the PDF)  2026-12-15
+ae581e0c9e08b64fd43d8a67448ec3b291d90c822440ddbe9c3de819af9bd5e3  prereg/prereg_RQ3_v1.0.pdf  prereg-RQ3-v1.0  ResearchBox:pending  2026-12-15
+48420ac07af190a04dd1332748cc2d3c60ea4b5248a79d76342ecfbbce5c5e68  prereg/prereg_RQ3_v1.0.md  prereg-RQ3-v1.0  (source of the PDF)  2026-12-15
