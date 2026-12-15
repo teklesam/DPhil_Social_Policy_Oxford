@@ -1,0 +1,2 @@
+# SHA-256 hashes of registered pre-registration files
+# Format: <sha256>  <file>  <git tag>  <ResearchBox box number>  <date registered>

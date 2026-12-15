@@ -1,0 +1,28 @@
+# --- Never commit survey or climate data (DHS Terms of Use) ---
+data/
+*.dta
+*.sav
+*.DTA
+*.rds
+*.RData
+*.parquet
+*.nc
+*.grib
+*.zip
+*_GPS*
+*GE*FL*
+# derived cluster-level files can identify locations
+*cluster*.csv
+
+# --- Drafts not yet registered ---
+prereg/drafts/
+
+# --- Environment / OS ---
+.Rproj.user/
+.Rhistory
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+renv/library/
+.DS_Store
+~$*
