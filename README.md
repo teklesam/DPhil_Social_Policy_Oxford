@@ -2,7 +2,9 @@
 
 Code and pre-registrations for the DPhil in Social Policy project
 **"Can Free Maternal Healthcare and School Fee Abolition Protect the Newborns of Adolescent Mothers from Extreme Heat and Drought in Sub-Saharan Africa?"**
-(Samuel Tekle, Department of Social Policy and Intervention, University of Oxford).
+(Samuel Tekle Mengistu, cited as **Mengistu S. T.**, Department of Social Policy and Intervention, University of Oxford).
+
+**Pre-registrations:** [RQ1 – ResearchBox #12432](https://researchbox.org/12432) · [RQ2 – ResearchBox #12434](https://researchbox.org/12434) · [RQ3 – ResearchBox #12435](https://researchbox.org/12435) (see [How to cite](#how-to-cite)).
 
 ## Research questions
 
@@ -55,9 +57,22 @@ tagged (`prereg-RQ1-v1.0`, and so on). Any change after registration is logged i
 
 | Pre-registration | Status | Tag | ResearchBox |
 |------------------|--------|-----|-------------|
-| RQ1 | Drafting | – | – |
-| RQ2 | Planned | – | – |
-| RQ3 | Planned | – | – |
+| RQ1 – heat, drought and the age gap | Registered 15 Dec 2026 (v1.0) | [`prereg-RQ1-v1.0`](../../tree/prereg-RQ1-v1.0/prereg) | [#12432](https://researchbox.org/12432) (code ZTBDRE) |
+| RQ2 – free maternal healthcare | Registered 15 Dec 2026 (v1.0) | [`prereg-RQ2-v1.0`](../../tree/prereg-RQ2-v1.0/prereg) | [#12434](https://researchbox.org/12434) (code TRTBGG) |
+| RQ3 – free secondary schooling | Registered 15 Dec 2026 (v1.0) | [`prereg-RQ3-v1.0`](../../tree/prereg-RQ3-v1.0/prereg) | [#12435](https://researchbox.org/12435) (code FKSISB) |
+
+The ResearchBox boxes are in draft (peer-review) mode until the papers are accepted; open them
+with the code shown. To check that a PDF is the registered version, compare its SHA-256 hash
+(`shasum -a 256 prereg/prereg_RQ1_v1.0.pdf`) with `prereg/HASHES.txt`. The pre-registration
+PDFs list the author as Samuel Tekle; this is the same person as Mengistu S. T.
+
+## How to cite
+
+- Mengistu ST. Heat, drought and the newborn survival gap between adolescent and adult mothers in Sub-Saharan Africa: pre-registration of Research Question 1, version 1.0. ResearchBox #12432; 2026. https://researchbox.org/12432
+- Mengistu ST. Does free maternal healthcare reduce the climate penalty on newborns of adolescent mothers in Sub-Saharan Africa? Pre-registration of Research Question 2, version 1.0. ResearchBox #12434; 2026. https://researchbox.org/12434
+- Mengistu ST. Does free secondary schooling reduce the climate penalty on newborns of adolescent mothers, alone and with free maternal healthcare? Pre-registration of Research Question 3, version 1.0. ResearchBox #12435; 2026. https://researchbox.org/12435
+
+Code: Mengistu ST. DPhil_Social_Policy_Oxford [code repository]. GitHub; 2026. https://github.com/teklesam/DPhil_Social_Policy_Oxford
 
 ## Ethics and governance
 
