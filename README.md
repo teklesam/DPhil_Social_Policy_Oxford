@@ -83,7 +83,9 @@ mapped at a scale that could identify a community. Use of AI tools is logged in
 
 ## Supervision
 
-Professor Lucie Cluver (primary), Dr Jasmin Abdel Ghany and Dr Neil Hart.
+Professor Lucie Cluver (primary), Dr Jasmin Abdel Ghany and Prof. Seth Flaxman.
+
+
 
 ## Licence
 
